@@ -1,6 +1,4 @@
-﻿// Optional Gemini configuration. Add your own key for local use only.
-// For a public deployment, proxy Gemini requests through a server instead.
+// Local-only configuration. Do not commit this file with a real key.
 window.CHESSLENS_CONFIG = {
-  geminiApiKey: ''
+  geminiApiKey: 'AQ.Ab8RN6IIYCfK6ITtJJlL-egHlmGiilINr_2oXsXF20-yIgBYNw'
 };
-
